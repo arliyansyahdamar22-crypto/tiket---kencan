@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+env/
+
+# Django
+db.sqlite3
+staticfiles/
+*.log
+
+# Editor
+.vscode/
+.idea/
+
+# Environment variables (jangan pernah upload file ini kalau berisi secret asli)
+.env
